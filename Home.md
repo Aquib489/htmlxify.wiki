@@ -1,4 +1,4 @@
-# Getting Started with htmlxify
+# Getting Started with HTMLXIFY
 
 Welcome to htmlxify! This guide will get you up and running in 5 minutes.
 
