@@ -714,5 +714,5 @@ Pick one of the ideas above and start building. The best way to learn is by doin
 
 **Happy HTMLx coding!** 🚀
 
-For help, check [HOW TO USE.md](HOW TO USE.md) or the [QUICK REFERENCE](QUICK REFERENCE).
+For help, check [HOW TO USE](https://github.com/Aquib489/htmlx/wiki/How-To-Use) or the [QUICK REFERENCES](https://github.com/Aquib489/htmlx/wiki/Quick-Refrences).
 
