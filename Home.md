@@ -4,10 +4,10 @@ Welcome to htmlxify! This guide will get you up and running in 5 minutes.
 
 ## 1. Installation (1 minute)
 
-### Option A: Install from TestPyPI (Recommended)
+### Option A: Install trough pip (Recommended)
 
 ```bash
-pip install -i https://test.pypi.org/simple/ htmlxify
+pip install htmlxify
 ```
 
 Done! You can now use the `htmlxify` command.
