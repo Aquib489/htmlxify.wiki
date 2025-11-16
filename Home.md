@@ -2,7 +2,7 @@
 
 Welcome to htmlxify! This guide will get you up and running in 5 minutes.
 
-## 1. Installation (1 minute)
+## 1. Installation
 
 ### Option A: Install trough pip (Recommended)
 
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 python cli.py --version
 ```
 
-## 2. Create Your First File (1 minute)
+## 2. Create Your First File
 
 Create a file called `hello.htmlxify` with this content:
 
@@ -49,7 +49,7 @@ div#app.container {
 
 Save it in any directory.
 
-## 3. Compile It (30 seconds)
+## 3. Compile It
 
 ```bash
 # Using installed package (recommended)
